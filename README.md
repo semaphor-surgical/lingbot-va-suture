@@ -23,7 +23,7 @@ In the first chunk of a session the first 12 actions are placeholders, not predi
 
 ## Setup
 
-Python 3.10, PyTorch 2.9, one CUDA GPU for inference.
+Python 3.10, PyTorch 2.13, one CUDA GPU for inference.
 
 ```bash
 pip install -r requirements.txt
